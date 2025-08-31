@@ -25,7 +25,13 @@ import { setupCounter } from './counter.js'
 // import DestructurarEjemplo from './ejemplos/07-destructurar.js'
 
 // Operador Spread
-import OperadorSpreadEjemplo from './ejemplos/08-operadorSpread.js'
+// import OperadorSpreadEjemplo from './ejemplos/08-operadorSpread.js'
+
+// Clases
+// import { Cuadrado, Rectangulo } from './ejemplos/09-clases.js'
+
+// Arreglo Map
+import MapEjemplo from './ejemplos/10-arregloMap.js'
 
 document.querySelector('#app').innerHTML = `
   <div>
@@ -42,6 +48,8 @@ document.querySelector('#app').innerHTML = `
     <p class="read-the-docs">
       Click on the Vite logo to learn more
     </p>
+  </div>
+  <div id="listado">
   </div>
 `
 
@@ -78,4 +86,21 @@ setupCounter(document.querySelector('#counter'))
 // DestructurarEjemplo();
 
 // Operador Spread
-OperadorSpreadEjemplo();
+// OperadorSpreadEjemplo();
+
+// Clases
+// Instanciar: Crear una variable a partir del tipo
+// const rectangulo1 = new Rectangulo(2, 3);
+
+// console.log(rectangulo1.alto);
+// rectangulo1.area();
+
+// const reactangulo2 = new Rectangulo(4, 5);
+// reactangulo2.area();
+
+// const cuadrado1 = new Cuadrado(5);
+// cuadrado1.area();
+
+// Arreglo Map
+const lista = MapEjemplo();
+document.querySelector("#listado").innerHTML = lista;
