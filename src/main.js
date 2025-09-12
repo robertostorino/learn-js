@@ -31,7 +31,11 @@ import { setupCounter } from './counter.js'
 // import { Cuadrado, Rectangulo } from './ejemplos/09-clases.js'
 
 // Arreglo Map
-import MapEjemplo from './ejemplos/10-arregloMap.js'
+// import MapEjemplo from './ejemplos/10-arregloMap.js'
+
+//Promesa
+// import { Promesa } from './ejemplos/11-asincrona.js'
+import { AsyncAwait } from './ejemplos/11-asincrona.js'
 
 document.querySelector('#app').innerHTML = `
   <div>
@@ -102,5 +106,9 @@ setupCounter(document.querySelector('#counter'))
 // cuadrado1.area();
 
 // Arreglo Map
-const lista = MapEjemplo();
-document.querySelector("#listado").innerHTML = lista;
+// const lista = MapEjemplo();
+// document.querySelector("#listado").innerHTML = lista;
+
+// Promesa
+// Promesa();
+AsyncAwait();
